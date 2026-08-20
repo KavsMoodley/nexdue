@@ -5,6 +5,17 @@ work across university modules. Tasks are tagged by module (PROG, INSY, CONE,
 MAPC, BUIS, …), and each task shows an auto-calculated, due-date-based priority
 meter that can never go stale.
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Active tasks, light](docs/screenshots/active-light.png) | ![Completed tasks, light](docs/screenshots/completed-light.png) |
+| Active list with urgency-tinted overdue card and priority meter/pill | Completed tab: cards flatten and dim |
+| ![Tag filter, light](docs/screenshots/filtered-light.png) | ![Edit task dialog, light](docs/screenshots/edit-dialog-light.png) |
+| Filter chips per module tag (with counts) | Add / edit form with tag autosuggest and date picker |
+| ![Active tasks, dark](docs/screenshots/active-dark.png) | ![Edit task dialog, dark](docs/screenshots/edit-dialog-dark.png) |
+| Full dark theme (follows system setting) | Same form in dark mode |
+
 ## Download
 
 Grab the latest APK from the **Releases** page
